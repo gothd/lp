@@ -1,12 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-holy-white: #f9f8f6;
-  --color-vatican-gold: #d4af37;
-  --color-liturgical-red: #8a1538;
-  --color-deep-dark: #0a0a0a;
+  /* NovaPaleta Gótica / Brutalista */
+  --color-void-black: #050505;
+  --color-moonlight: #eaeaea;
+  --color-velvet-crimson: #720016;
+  --color-concrete: #121212;
 
-  --font-serif: "Playfair Display", serif;
+  --font-serif: "Cormorant Garamond", serif;
   --font-sans: "Inter", sans-serif;
 
   /* Animações Customizadas */
@@ -43,8 +44,8 @@
 
 @layer base {
   body {
-    background-color: var(--color-holy-white);
-    color: var(--color-deep-dark);
+    background-color: var(--color-void-black);
+    color: var(--color-moonlight);
     font-family: var(--font-sans);
     overflow-x: hidden;
   }
